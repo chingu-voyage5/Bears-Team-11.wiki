@@ -77,7 +77,7 @@ style/everything-is-wrong-#99
 ## TLDR
 * One team member reviews all pulls into `development`, all team members review pulls into `master`
 * Only pull against the `development` branch from your remote working branch. Once we all agree that the `development` branch is stable and bug free, it will be merged into master for specific and timely deployments.
-* When the pull request is accepted, it will be merged into the `development` branch when the pull request:
+* When the pull request is accepted, it will be ~merged~ **rebased and merged** into the `development` branch when the pull request:
     * meets the requirements above
     * satisfies the coding standards
     * shows all merge conflicts as resolved
