@@ -65,6 +65,7 @@ style/everything-is-wrong-#99
   * Go to the repo and open a pull request against `development`
     * Write within the title or description `closes #<issueNumber>`for Waffle automation
   * Have you team review your code, changes and comments and review any suggestions. Always remove `console.logs` and **dead code**. Make sure you are in-line with the style guide.
+    * The team member reviewing the request will **rebase and merge** the branch into `development`, not a simple **merge**. This is for a nice and clean `development/master` commit history in the future.
 * **After a successful pull request**
   * It's a good idea to remove the branch that was merged to `development` to avoid unused, extraneous branch nonsense.
     * If you need to remove it manually, run `git push --delete origin <branch-name>`. Be sure it is the right branch name!
