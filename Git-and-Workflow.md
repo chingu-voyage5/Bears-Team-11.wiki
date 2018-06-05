@@ -31,10 +31,10 @@ An issue number must be included for waffle automation.
 
 #### Examples
 ```
-feature/interactive-map-#12
-refactor/add-prop-types-#27
-bug/login-ie-#45
-style/everything-is-wrong-#99
+feature/#12-interactive-map
+refactor/#27-add-prop-types
+bug/#45-login-ie
+style/#99-everything-is-wrong
 ```
 ## Git Commits
 * **Commit early and often**. It's good for your health. It keeps the bugs at bay.
